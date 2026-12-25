@@ -1,5 +1,7 @@
 # Bangla & English Named Entity Recognition (NER) with MISTRAL, BERT, and FLAN T5
 
+> **Credit:** This is not my original work. Copyright belongs to Md Bikasuzzaman ([Bikas0](https://github.com/Bikas0)). The code comes from [Bikas0/Name-Entity-Recognition-with-Mistral-BERT-FLAN-LLModels](https://github.com/Bikas0/Name-Entity-Recognition-with-Mistral-BERT-FLAN-LLModels) and [polok-dev98/NameEntityRecognition-with-Mistral-BERT-FLAN-LLModels](https://github.com/polok-dev98/NameEntityRecognition-with-Mistral-BERT-FLAN-LLModels). MIT License, see [LICENSE](LICENSE).
+
 This repository contains a Name Entity Recognition (NER) system implemented using <b>MISTRAL, BERT, and FLAN T5</b> models. The system can identify and classify:
 1. For English: Software and Security Entities such as Software Versions, Programming Languages, Files or Functions, Applications or Software Names, Operating Systems etc.
 2. For Bangla:  Persons name, Organizations, and Locations, Email, Phone number, Digit, Objects.
